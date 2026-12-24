@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "id": "yourname.ai-layout",
+  "name": "AI Layout",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "Local layout generator: cube, ship, wave, ball. 3 per day."
+}
